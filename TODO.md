@@ -1,0 +1,2 @@
+- [x] Update Assat/login.html/style.css with enhanced styling for the login page (center form, add background, style inputs, labels, button)
+- [x] Test the login page by opening Assat/login.html/login.html in a browser to verify styling

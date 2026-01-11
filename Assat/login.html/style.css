@@ -1,0 +1,45 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: aquamarine
+    
+}
+
+/* Container for the login form */
+.login {
+    background-color: rgb(179, 31, 142);
+    width: 450px;
+    padding:10px 20px 10px ;
+    margin:250px auto;
+}
+.login h2{
+    text-align: center;
+    color:rgb(24, 24, 197);
+    
+}
+.login label{
+    display: block;
+    
+
+}
+
+.input input{
+    width: 100%;
+    font-size: 1.2em;
+    border: 1px solid;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin: 5px 0px 15px;
+}
+.sub{
+   text-align: center;
+   
+}
+button{
+    background-color: aqua;
+    font-size: 25px;
+    border-radius: 8px;
+    color: rgb(14, 158, 115);
+
+}
